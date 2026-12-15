@@ -7,7 +7,7 @@ export const profile = {
   location: 'Coimbatore, Tamil Nadu, India',
   linkedin: 'https://www.linkedin.com/in/harshavarthini-s05',
   github: 'https://github.com/harsha0315',
-  resumePath: '/resume.pdf',      // file lives in /public
+  resumePath: import.meta.env.BASE_URL + 'resume.pdf', // file lives in /public
   profileImage: '',               // e.g. '/profile.jpg' (put the file in /public)
   formspreeId: import.meta.env.VITE_FORMSPREE_ID || '',
 }
