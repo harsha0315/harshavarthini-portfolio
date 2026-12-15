@@ -8,7 +8,7 @@ export const projects = [
     description: 'A job portal where users register, browse job listings and apply to jobs.',
     features: ['React (Vite) and Tailwind CSS frontend with React Router across listings, applications and authentication','Django REST Framework backend with token-based authentication; duplicate applications blocked','PostgreSQL (SQLite in development); every API verified with Postman'],
     tech: ['Python','Django','DRF','React','Tailwind CSS','PostgreSQL','Postman'], github: '', demo: '' },
-  { title: 'Event Registration System: Console App', year: '2023', image: '',
+  { title: 'Event Registration System: Console App', year: '2023', image: import.meta.env.BASE_URL + 'event-management.jpg',
     description: 'A Python and MySQL console application for managing events and participant registrations.',
     features: ['Create, view and delete events; register or cancel participants','3-table relational schema (events, participants, registrations)','Seat limits enforced with database transactions; duplicate registrations prevented'],
     tech: ['Python','MySQL','SQL','Transactions'], github: '', demo: '' },
